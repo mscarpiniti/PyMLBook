@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Classification Result</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .message {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #eeeeee;
+            border-radius: 5px;
+        }
+
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e8f4ff;
+            border-radius: 5px;
+        }
+
+        .spam {
+            color: #b00020;
+        }
+
+        .ham {
+            color: #006400;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+
+<body>
+
+<div class="container">
+
+    <h1>Classification Result</h1>
+
+    <div class="message">
+
+        <h3>Message</h3>
+
+        <p>
+            {{ content }}
+        </p>
+
+    </div>
+
+
+    <div class="result">
+
+        <h3>Prediction</h3>
+
+        {% if prediction == "spam" %}
+
+            <p class="spam">
+                <strong>SPAM</strong>
+            </p>
+
+        {% else %}
+
+            <p class="ham">
+                <strong>HAM</strong>
+            </p>
+
+        {% endif %}
+
+
+        <p>
+            Spam probability:
+            <strong>{{ "%.2f"|format(probability) }}%</strong>
+        </p>
+
+    </div>
+
+
+    <a href="/">
+        Classify another message
+    </a>
+
+</div>
+
+</body>
+
+</html>
