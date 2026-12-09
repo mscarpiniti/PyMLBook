@@ -42,7 +42,7 @@ For stochastic algorithms, numerical values may vary slightly depending on the s
 
 
 ## Organization
-The slide files follow the organization of the book. Presentations are provided for the main chapters and for selected appendices.
+The slide files follow the organization of the book. Presentations are provided for all the chapters and appendices.
 
 The material progresses from Python programming and scientific-computing tools to the foundations and practical use of machine-learning methods, including topics such as:
 - Python programming;
