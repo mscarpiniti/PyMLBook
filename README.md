@@ -70,5 +70,14 @@ Open this repository in [Colaboratory](https://colab.research.google.com/github/
 <a href="https://colab.research.google.com/github/mscarpiniti/PyMLBook/blob/master/"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
 
 
+## Slide presentations
+This repository contains the slide presentations accompanying the book, available in the corresponding fold.
+The slides have been designed as a *teaching and study companion* to the material presented in the book. They follow the organization and terminology of the corresponding chapters, summarizing the main concepts, equations, algorithms, and computational procedures in a form suitable for lectures, classroom discussion, and individual review. Book figures are omitted either to keep the presentations compact or because they are better understood in the context of the complete discussion provided in the text.
+
+The slides may show selected code fragments when they are useful for explaining an algorithm or a programming concept. However, they deliberately **do not report the numerical results, plots, or other outputs produced by the code**. This is an intentional pedagogical choice.
+
+> Running the code is an essential part of the learning process. It allows the reader to move from a passive understanding of an algorithm to a direct investigation of its behavior.
+
+
 ## License
 The code in this repository, including all code samples in the notebooks listed above, is released under the [Apache License, Version 2.0](LICENSE). Read more at the [Open Source Initiative](https://opensource.org/license/apache-2.0).
